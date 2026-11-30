@@ -5,7 +5,7 @@
 ## 👩‍💻 About Me
 - 🎓 I'm a Yeungjin university student majoring in programming and AI
 - 💻 I love working with Python, PHP!
-- 🌱 Currently learning: Laravel & React
+- 🌱 Currently learning: Laravel & AI
 
 ## 🛠 Technologies & Tools
 <p align="left">
